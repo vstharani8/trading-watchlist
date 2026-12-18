@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Combined Watchlist — 2026-11-19</title>
+<title>Combined Watchlist — 2026-12-18</title>
 <style>
   :root {
     --bg: #0d1117; --surface: #161b22; --border: #30363d;
@@ -106,7 +106,6 @@
 
     
     
-    
     <div class="date-picker">
       <label for="dp_watchlist_combined">Date:</label>
       <select id="dp_watchlist_combined" onchange="go_watchlist_combined()">
@@ -207,22 +206,78 @@
     
     
     
-    
-    
 <div class="container">
 
-<h1>🎯 Combined Watchlist — 2026-11-19</h1>
+<h1>🎯 Combined Watchlist — 2026-12-18</h1>
 <div class="updated">Auto-generated from cron (Mon-Fri 6 AM SGT). Hard-cut + sector filter applied.</div>
 
 <div class="sectors">
   <div class="sectors-label">Strong sectors today</div>
-  <div class="sector-list"><span>Consumer Durables</span></div>
+  <div class="sector-list"><span>Health Technology</span></div>
 </div>
 
-<div class="stats"><div class="stat"><div class="stat-label">BUY (actionable)</div><div class="stat-value">0</div></div><div class="stat"><div class="stat-label">WATCH</div><div class="stat-value">0</div></div><div class="stat"><div class="stat-label">Skipped</div><div class="stat-value">0</div></div><div class="stat"><div class="stat-label">Strong sectors</div><div class="stat-value">1</div></div><div class="stat"><div class="stat-label">Dropped (filtered)</div><div class="stat-value">0</div></div></div>
+<div class="stats"><div class="stat"><div class="stat-label">BUY (actionable)</div><div class="stat-value">1</div></div><div class="stat"><div class="stat-label">WATCH</div><div class="stat-value">2</div></div><div class="stat"><div class="stat-label">Skipped</div><div class="stat-value">0</div></div><div class="stat"><div class="stat-label">Strong sectors</div><div class="stat-value">1</div></div><div class="stat"><div class="stat-label">Dropped (filtered)</div><div class="stat-value">23</div></div></div>
 
-<h2>✅ BUY (actionable)</h2><p class="muted">None</p>
-<h2>👁 WATCH (degraded / chop / earnings)</h2><p class="muted">None</p>
+<h2>✅ BUY (actionable)</h2>
+<table class="watch">
+<thead><tr>
+<th>Ticker</th><th>Decision</th><th>Tier</th><th>Source</th><th>Setup</th>
+<th>RS</th><th>Price</th><th>1d%</th><th>→EMA10</th><th>Score</th>
+<th>Size</th><th>Sector</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="ticker">KYMR</td>
+<td class="buy">✅ BUY</td>
+<td style="color:var(--muted)"></td>
+<td>momentum</td>
+<td>TIGHT</td>
+<td>96.5</td>
+<td>$159.00</td>
+<td class="pos">+2.4%</td>
+<td class="pos">+0.3%</td>
+<td>0.0</td>
+<td>1.0×</td>
+<td>Health Technology</td>
+</tr>
+</tbody></table>
+<h2>👁 WATCH (degraded / chop / earnings)</h2>
+<table class="watch">
+<thead><tr>
+<th>Ticker</th><th>Decision</th><th>Tier</th><th>Source</th><th>Setup</th>
+<th>RS</th><th>Price</th><th>1d%</th><th>→EMA10</th><th>Score</th>
+<th>Size</th><th>Sector</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="ticker">VOR</td>
+<td class="watch">👁 WATCH</td>
+<td style="color:var(--muted)">tier2</td>
+<td>compression</td>
+<td>Tight</td>
+<td>89.8</td>
+<td>$23.00</td>
+<td class="pos">+4.0%</td>
+<td class="pos">+1.5%</td>
+<td>67.7</td>
+<td>0.7×</td>
+<td>Health Technology</td>
+</tr>
+<tr>
+<td class="ticker">ADPT</td>
+<td class="watch">👁 WATCH</td>
+<td style="color:var(--muted)">tier2</td>
+<td>compression</td>
+<td>Tight</td>
+<td>96.2</td>
+<td>$31.70</td>
+<td class="neg">-1.9%</td>
+<td class="pos">+2.7%</td>
+<td>67.3</td>
+<td>0.7×</td>
+<td>Health Technology</td>
+</tr>
+</tbody></table>
 
 <footer>
 Filter chain: compression_scan + momentum_scan + sector_rotation → hard-cut history → shakeout signature
