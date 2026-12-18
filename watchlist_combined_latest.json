@@ -1,8 +1,157 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-12-18",
   "strong_sectors": [
-    "Consumer Durables"
+    "Health Technology"
   ],
-  "watchlist": [],
-  "dropped_count": 0
+  "watchlist": [
+    {
+      "source": "momentum",
+      "ticker": "KYMR",
+      "setup": "TIGHT",
+      "rs": 96.5,
+      "1M": 26.5,
+      "price": 159,
+      "chg": 2.44,
+      "dist10": 0.3,
+      "dist20": 2.1,
+      "adr": 5.5,
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "hard_cut_count": 2,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": NaN,
+        "lower_wick": NaN,
+        "upper_wick": NaN,
+        "body_pct": NaN
+      },
+      "_rank_score": 60.0,
+      "_reasons": [
+        "strong sector (Health Technology)",
+        "momentum TIGHT",
+        "RS 96 mild extension \u26a0",
+        "d10 +0.3% lifted",
+        "1M +26% ok"
+      ],
+      "_extension_watch": true,
+      "_strong_pullback": false,
+      "_setup_tier": "CLEAN",
+      "_size_multiplier": 1.0,
+      "_decision": "BUY",
+      "_decision_label": "\u2713SP shallow",
+      "_decision_reason": "\u2713SP shallow + neutral + dist10 +0.3% in entry zone",
+      "_down_hc_count": 0,
+      "_unrecovered_down_hc": 0,
+      "_recovered_down_hc": 0,
+      "_recovery_map": {},
+      "_up_hc_count": 2,
+      "_ema20_zone": false,
+      "_dist20": NaN,
+      "_ema20": 155.6,
+      "_ema20_zone_band": "E20\u2717 nan%",
+      "_deduped_count": 1
+    },
+    {
+      "source": "compression",
+      "ticker": "VOR",
+      "setup": "Tight",
+      "rs": 89.8,
+      "score": 67.65,
+      "price": 23,
+      "chg": 4.03,
+      "dist10": 1.5,
+      "dist20": 4.8,
+      "ema_spread": 3.31,
+      "adr": 6.4,
+      "tier": "tier2",
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "hard_cut_count": 3,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": NaN,
+        "lower_wick": NaN,
+        "upper_wick": NaN,
+        "body_pct": NaN
+      },
+      "_rank_score": 53.4,
+      "_reasons": [
+        "strong sector (Health Technology)",
+        "compression Tight",
+        "RS 90 acceptable",
+        "d10 +1.5% lifted"
+      ],
+      "_extension_watch": false,
+      "_strong_pullback": false,
+      "_setup_tier": "DEGRADED",
+      "_size_multiplier": 0.7,
+      "_decision": "WATCH",
+      "_decision_label": "WATCH",
+      "_decision_reason": "tier DEGRADED, sig neutral",
+      "_down_hc_count": 2,
+      "_unrecovered_down_hc": 1,
+      "_recovered_down_hc": 1,
+      "_recovery_map": {
+        "17": true,
+        "23": false
+      },
+      "_up_hc_count": 1,
+      "_ema20_zone": false,
+      "_dist20": NaN,
+      "_ema20": 21.81,
+      "_ema20_zone_band": "E20\u2717 nan%",
+      "_deduped_count": 1
+    },
+    {
+      "source": "compression",
+      "ticker": "ADPT",
+      "setup": "Tight",
+      "rs": 96.2,
+      "score": 67.35,
+      "price": 31.7,
+      "chg": -1.95,
+      "dist10": 2.7,
+      "dist20": 4.7,
+      "ema_spread": 1.96,
+      "adr": 5.1,
+      "tier": "tier2",
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "hard_cut_count": 1,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": NaN,
+        "lower_wick": NaN,
+        "upper_wick": NaN,
+        "body_pct": NaN
+      },
+      "_rank_score": 39.3,
+      "_reasons": [
+        "strong sector (Health Technology)",
+        "compression Tight",
+        "RS 96 mild extension \u26a0",
+        "d10 +2.7% lifted"
+      ],
+      "_extension_watch": true,
+      "_strong_pullback": false,
+      "_setup_tier": "DEGRADED",
+      "_size_multiplier": 0.7,
+      "_decision": "WATCH",
+      "_decision_label": "WATCH",
+      "_decision_reason": "tier DEGRADED, sig neutral",
+      "_down_hc_count": 1,
+      "_unrecovered_down_hc": 1,
+      "_recovered_down_hc": 0,
+      "_recovery_map": {
+        "19": false
+      },
+      "_up_hc_count": 0,
+      "_ema20_zone": false,
+      "_dist20": NaN,
+      "_ema20": 30.33,
+      "_ema20_zone_band": "E20\u2717 nan%",
+      "_deduped_count": 1
+    }
+  ],
+  "dropped_count": 23
 }
