@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-21",
+  "strong_sectors": [
+    "Commercial Services",
+    "Communications",
+    "Electronic Technology",
+    "Health Services",
+    "Health Technology",
+    "Technology Services"
+  ],
+  "watchlist": [
+    {
+      "source": "comp+mom",
+      "ticker": "REPL",
+      "setup": "TIGHT \u00b7 Tight",
+      "rs": 99.1,
+      "1M": 26.6,
+      "price": 23.85,
+      "chg": 0.29,
+      "dist10": -0.3,
+      "dist20": 1.7,
+      "adr": 5.5,
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "hard_cut_count": 4,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": 30.2,
+        "lower_wick": 0.325,
+        "upper_wick": 0.61,
+        "body_pct": 13.0
+      },
+      "_rank_score": 44.0,
+      "_reasons": [
+        "strong sector (Health Technology)",
+        "momentum TIGHT",
+        "RS 99 strong-pullback \u2713",
+        "d10 -0.3% tight",
+        "1M +27% ok"
+      ],
+      "_extension_watch": false,
+      "_strong_pullback": true,
+      "_setup_tier": "CHOP",
+      "_size_multiplier": 0.5,
+      "_decision": "WATCH",
+      "_decision_label": "WATCH",
+      "_decision_reason": "tier CHOP, sig neutral",
+      "_down_hc_count": 2,
+      "_unrecovered_down_hc": 2,
+      "_recovered_down_hc": 0,
+      "_recovery_map": {
+        "1": false,
+        "15": false
+      },
+      "_up_hc_count": 2,
+      "_ema20_zone": true,
+      "_dist20": 0.72,
+      "_ema20": 23.68,
+      "_ema20_zone_band": "E20\u2713 \u00b10.7%",
+      "_deduped_count": 2
+    },
+    {
+      "source": "momentum",
+      "ticker": "TNGX",
+      "setup": "TIGHT",
+      "rs": 97.4,
+      "1M": 23.3,
+      "price": 27.26,
+      "chg": 1.15,
+      "dist10": 2.7,
+      "dist20": 4.8,
+      "adr": 6.1,
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "hard_cut_count": 4,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": 42.5,
+        "lower_wick": 0.37,
+        "upper_wick": 0.65,
+        "body_pct": 9.7
+      },
+      "_rank_score": 30.0,
+      "_reasons": [
+        "strong sector (Health Technology)",
+        "momentum TIGHT",
+        "RS 97 mild extension \u26a0",
+        "d10 +2.7% lifted",
+        "1M +23% ok"
+      ],
+      "_extension_watch": true,
+      "_strong_pullback": false,
+      "_setup_tier": "CHOP",
+      "_size_multiplier": 0.5,
+      "_decision": "WATCH",
+      "_decision_label": "WATCH",
+      "_decision_reason": "tier CHOP, sig neutral",
+      "_down_hc_count": 3,
+      "_unrecovered_down_hc": 2,
+      "_recovered_down_hc": 1,
+      "_recovery_map": {
+        "1": false,
+        "15": true,
+        "19": false
+      },
+      "_up_hc_count": 1,
+      "_ema20_zone": true,
+      "_dist20": 4.59,
+      "_ema20": 26.06,
+      "_ema20_zone_band": "E20\u2713 \u00b14.6%",
+      "_deduped_count": 1
+    }
+  ],
+  "dropped_count": 22
+}
