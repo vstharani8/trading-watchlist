@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-12-24 22:01 UTC",
+  "spx_chg": 0.7113969890654487,
+  "total_universe": 3000,
+  "qualifying": 5,
+  "tier1_count": 2,
+  "tier2_count": 3,
+  "tier3_count": 0,
+  "tier1": [
+    {
+      "ticker": "SG",
+      "rs": 95.9,
+      "score": 78.975,
+      "price": 12.28,
+      "chg": -2.07,
+      "dist10": -2.3,
+      "dist20": -2.6,
+      "ema_spread": 0.3,
+      "adr": 6.1,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "U",
+      "rs": 94.6,
+      "score": 73.85,
+      "price": 53.49,
+      "chg": 4.11,
+      "dist10": 4.4,
+      "dist20": 5.8,
+      "ema_spread": 1.32,
+      "adr": 5.6,
+      "setup": "\ud83d\udcd0 Tight"
+    }
+  ],
+  "tier2": [
+    {
+      "ticker": "CRWD",
+      "rs": 95.1,
+      "score": 69.775,
+      "price": 259.64,
+      "chg": 1.0,
+      "dist10": 4.0,
+      "dist20": 6.0,
+      "ema_spread": 1.97,
+      "adr": 5.2,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "MRNA",
+      "rs": 99.9,
+      "score": 68.275,
+      "price": 250.86,
+      "chg": -0.5,
+      "dist10": 3.0,
+      "dist20": 4.7,
+      "ema_spread": 1.65,
+      "adr": 7.3,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "HPE",
+      "rs": 87.9,
+      "score": 59.575,
+      "price": 50.92,
+      "chg": 1.94,
+      "dist10": 6.7,
+      "dist20": 8.4,
+      "ema_spread": 1.56,
+      "adr": 5.3,
+      "setup": "\ud83d\udcd0 Tight"
+    }
+  ],
+  "full_rankings": [
+    {
+      "ticker": "SG",
+      "rs": 95.9,
+      "score": 78.975,
+      "price": 12.28,
+      "chg": -2.07,
+      "dist10": -2.3,
+      "dist20": -2.6,
+      "ema_spread": 0.3,
+      "adr": 6.1,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "U",
+      "rs": 94.6,
+      "score": 73.85,
+      "price": 53.49,
+      "chg": 4.11,
+      "dist10": 4.4,
+      "dist20": 5.8,
+      "ema_spread": 1.32,
+      "adr": 5.6,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "HPE",
+      "rs": 87.9,
+      "score": 59.575,
+      "price": 50.92,
+      "chg": 1.94,
+      "dist10": 6.7,
+      "dist20": 8.4,
+      "ema_spread": 1.56,
+      "adr": 5.3,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "MRNA",
+      "rs": 99.9,
+      "score": 68.275,
+      "price": 250.86,
+      "chg": -0.5,
+      "dist10": 3.0,
+      "dist20": 4.7,
+      "ema_spread": 1.65,
+      "adr": 7.3,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "CRWD",
+      "rs": 95.1,
+      "score": 69.775,
+      "price": 259.64,
+      "chg": 1.0,
+      "dist10": 4.0,
+      "dist20": 6.0,
+      "ema_spread": 1.97,
+      "adr": 5.2,
+      "setup": "\ud83d\udcd0 Tight"
+    }
+  ]
+}
