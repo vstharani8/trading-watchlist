@@ -1,7 +1,7 @@
-# Pattern Performance Audit — 2026-12-23
+# Pattern Performance Audit — 2026-12-24
 
 Lookback: 90 calendar days. Forward windows: [5, 10, 20] trading days.
-Total scan appearances: 227. With forward data: 227.
+Total scan appearances: 217. With forward data: 217.
 
 > Each scan appearance is treated as an independent entry signal. Tickers appearing
 > on consecutive days are NOT deduped — pattern repeat-ability is part of the answer.
@@ -10,24 +10,24 @@ Total scan appearances: 227. With forward data: 227.
 
 | Setup | N | 5d Win% | 5d Avg% | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 📐 Tight | 128 | 45.7% | -0.71% | 24.1% | -7.86% | 33.6% | -8.62% |
-| 🌀 Coil | 66 | 53.3% | 0.33% | 46.7% | -3.55% | 35.0% | -5.67% |
-| 📍 Near | 33 | 42.3% | -0.34% | 30.8% | -6.5% | 26.9% | -10.04% |
+| 📐 Tight | 123 | 43.7% | -0.77% | 26.1% | -7.41% | 36.1% | -6.88% |
+| 🌀 Coil | 65 | 51.6% | 0.42% | 46.9% | -3.19% | 35.9% | -4.92% |
+| 📍 Near | 29 | 51.7% | 0.87% | 44.8% | -4.09% | 44.8% | -4.57% |
 
 ## Performance by Tier
 
 | Tier | N | 5d Win% | 5d Avg% | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| tier2 | 124 | 41.3% | -1.34% | 24.8% | -8.19% | 30.3% | -10.4% |
-| tier1 | 103 | 54.8% | 0.81% | 39.8% | -4.32% | 36.6% | -5.02% |
+| tier2 | 118 | 44.3% | -0.85% | 32.2% | -6.91% | 38.3% | -7.47% |
+| tier1 | 99 | 50.5% | 0.61% | 38.1% | -4.23% | 36.1% | -4.19% |
 
 ## Performance by RS Bucket
 
 | RS Bucket | N | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|
-| 95+ | 132 | 29.9% | -7.62% | 28.2% | -11.46% |
-| 90-94 | 55 | 37.5% | -5.2% | 33.3% | -5.86% |
-| 85-89 | 40 | 29.7% | -4.13% | 48.6% | 0.58% |
+| 95+ | 126 | 31.7% | -6.94% | 31.7% | -9.17% |
+| 90-94 | 55 | 42.6% | -3.98% | 38.9% | -4.27% |
+| 85-89 | 36 | 34.3% | -3.88% | 54.3% | 2.67% |
 
 ## Top 10 — 20d Returns
 
