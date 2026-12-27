@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24 22:01 UTC",
+  "timestamp": "2026-12-27 22:01 UTC",
   "spx_chg": 0.7113969890654487,
   "total_universe": 3000,
   "qualifying": 5,
@@ -21,8 +21,8 @@
     },
     {
       "ticker": "U",
-      "rs": 94.6,
-      "score": 73.85,
+      "rs": 94.7,
+      "score": 73.875,
       "price": 53.49,
       "chg": 4.11,
       "dist10": 4.4,
@@ -85,8 +85,8 @@
     },
     {
       "ticker": "U",
-      "rs": 94.6,
-      "score": 73.85,
+      "rs": 94.7,
+      "score": 73.875,
       "price": 53.49,
       "chg": 4.11,
       "dist10": 4.4,
