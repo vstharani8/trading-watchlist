@@ -1,7 +1,7 @@
-# Pattern Performance Audit — 2026-12-28
+# Pattern Performance Audit — 2026-12-29
 
 Lookback: 90 calendar days. Forward windows: [5, 10, 20] trading days.
-Total scan appearances: 200. With forward data: 200.
+Total scan appearances: 191. With forward data: 191.
 
 > Each scan appearance is treated as an independent entry signal. Tickers appearing
 > on consecutive days are NOT deduped — pattern repeat-ability is part of the answer.
@@ -10,39 +10,39 @@ Total scan appearances: 200. With forward data: 200.
 
 | Setup | N | 5d Win% | 5d Avg% | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 📐 Tight | 115 | 34.0% | -2.05% | 17.0% | -9.06% | 31.0% | -6.96% |
-| 🌀 Coil | 59 | 55.4% | 0.18% | 51.8% | -3.51% | 42.9% | -3.65% |
-| 📍 Near | 26 | 36.0% | -1.07% | 36.0% | -5.03% | 44.0% | -3.75% |
+| 📐 Tight | 111 | 35.0% | -1.98% | 24.3% | -7.19% | 35.0% | -5.72% |
+| 🌀 Coil | 55 | 63.0% | 0.9% | 61.1% | -2.21% | 55.6% | -2.45% |
+| 📍 Near | 25 | 30.4% | -1.41% | 30.4% | -4.52% | 34.8% | -5.44% |
 
 ## Performance by Tier
 
 | Tier | N | 5d Win% | 5d Avg% | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| tier2 | 111 | 32.7% | -2.31% | 23.5% | -7.96% | 33.7% | -6.69% |
-| tier1 | 89 | 50.6% | 0.06% | 38.6% | -5.4% | 39.8% | -4.08% |
+| tier2 | 108 | 31.7% | -2.18% | 26.7% | -6.21% | 34.7% | -5.77% |
+| tier1 | 83 | 57.0% | 0.41% | 48.1% | -4.26% | 49.4% | -3.34% |
 
 ## Performance by RS Bucket
 
 | RS Bucket | N | 10d Win% | 10d Avg% | 20d Win% | 20d Avg% |
 |---|---:|---:|---:|---:|---:|
-| 95+ | 112 | 23.3% | -8.3% | 30.1% | -8.38% |
-| 90-94 | 50 | 45.7% | -4.04% | 43.5% | -2.34% |
-| 85-89 | 38 | 31.2% | -5.84% | 46.9% | -0.72% |
+| 95+ | 107 | 34.0% | -6.49% | 40.0% | -6.83% |
+| 90-94 | 51 | 50.0% | -3.19% | 47.9% | -2.31% |
+| 85-89 | 33 | 21.9% | -5.07% | 34.4% | -1.64% |
 
 ## Top 10 — 20d Returns
 
 | Ticker | Date | Setup | RS | Scan$ | 20d$ | Return |
 |---|---|---|---:|---:|---:|---:|
 | REPL | 10-06 | 📐 Tight | 96.4 | 13.25 | 20.65 | +55.9% |
-| NTSK | 09-30 | 📍 Near | 90.5 | 17.44 | 26.52 | +52.1% |
 | NTSK | 10-01 | 📍 Near | 90.3 | 17.85 | 26.19 | +46.7% |
 | TENB | 10-01 | 🌀 Coil | 88.9 | 36.11 | 51.78 | +43.4% |
 | TENB | 10-02 | 🌀 Coil | 88.7 | 36.85 | 50.75 | +37.7% |
 | NTSK | 10-02 | 📍 Near | 91.2 | 17.75 | 24.30 | +36.9% |
 | REPL | 10-02 | 📐 Tight | 97.3 | 13.07 | 17.61 | +34.7% |
-| TENB | 09-30 | 🌀 Coil | 87.0 | 36.39 | 48.72 | +33.9% |
 | REPL | 10-01 | 📐 Tight | 97.1 | 13.45 | 17.39 | +29.3% |
 | TENB | 10-05 | 🌀 Coil | 89.4 | 38.51 | 47.45 | +23.2% |
+| CAI | 10-06 | 📐 Tight | 90.3 | 27.45 | 32.85 | +19.6% |
+| NTSK | 10-05 | 📐 Tight | 90.9 | 18.42 | 22.00 | +19.4% |
 
 ## Bottom 10 — 20d Returns
 
