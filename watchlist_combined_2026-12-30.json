@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "strong_sectors": [
+    "Commercial Services",
+    "Technology Services"
+  ],
+  "watchlist": [
+    {
+      "source": "compression",
+      "ticker": "U",
+      "setup": "Tight",
+      "rs": 93.3,
+      "score": 67.72500000000001,
+      "price": 53.2,
+      "chg": -0.67,
+      "dist10": 1.8,
+      "dist20": 3.6,
+      "ema_spread": 1.8,
+      "adr": 5.2,
+      "tier": "tier2",
+      "sector": "Technology Services",
+      "industry": "Packaged Software",
+      "hard_cut_count": 2,
+      "candle_signature": {
+        "verdict": "neutral",
+        "close_pos_pct": 27.8,
+        "lower_wick": 0.49,
+        "upper_wick": 0.9,
+        "body_pct": 21.0
+      },
+      "_rank_score": 60.4,
+      "_reasons": [
+        "strong sector (Technology Services)",
+        "compression Tight",
+        "RS 93 sweet spot",
+        "d10 +1.8% lifted"
+      ],
+      "_extension_watch": false,
+      "_strong_pullback": false,
+      "_setup_tier": "DEGRADED",
+      "_size_multiplier": 0.7,
+      "_decision": "WATCH",
+      "_decision_label": "WATCH",
+      "_decision_reason": "tier DEGRADED, sig neutral",
+      "_down_hc_count": 1,
+      "_unrecovered_down_hc": 1,
+      "_recovered_down_hc": 0,
+      "_recovery_map": {
+        "13": false
+      },
+      "_up_hc_count": 1,
+      "_ema20_zone": true,
+      "_dist20": 3.4,
+      "_ema20": 51.45,
+      "_ema20_zone_band": "E20\u2713 \u00b13.4%",
+      "_deduped_count": 1
+    }
+  ],
+  "dropped_count": 13
+}
