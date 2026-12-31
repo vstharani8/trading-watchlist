@@ -1,0 +1,243 @@
+{
+  "timestamp": "2026-12-31 22:01 UTC",
+  "spx_chg": -0.8979136431587782,
+  "total_universe": 3000,
+  "qualifying": 10,
+  "tier1_count": 7,
+  "tier2_count": 2,
+  "tier3_count": 1,
+  "tier1": [
+    {
+      "ticker": "SG",
+      "rs": 96.8,
+      "score": 84.8,
+      "price": 12.89,
+      "chg": -1.45,
+      "dist10": 1.0,
+      "dist20": 1.4,
+      "ema_spread": 0.45,
+      "adr": 5.5,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "REPL",
+      "rs": 99.1,
+      "score": 79.775,
+      "price": 23.35,
+      "chg": 2.19,
+      "dist10": -0.6,
+      "dist20": -0.3,
+      "ema_spread": 0.37,
+      "adr": 5.5,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "ZETA",
+      "rs": 95.4,
+      "score": 77.64999999999999,
+      "price": 36.48,
+      "chg": 0.19,
+      "dist10": -0.3,
+      "dist20": 1.2,
+      "ema_spread": 1.56,
+      "adr": 5.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "ERAS",
+      "rs": 99.6,
+      "score": 73.9,
+      "price": 17.67,
+      "chg": -1.89,
+      "dist10": -4.4,
+      "dist20": -3.0,
+      "ema_spread": 1.48,
+      "adr": 6.3,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "U",
+      "rs": 92.7,
+      "score": 72.675,
+      "price": 52.75,
+      "chg": -0.85,
+      "dist10": 0.8,
+      "dist20": 2.5,
+      "ema_spread": 1.7,
+      "adr": 5.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "SMMT",
+      "rs": 91.3,
+      "score": 71.825,
+      "price": 21.43,
+      "chg": 0.85,
+      "dist10": -3.3,
+      "dist20": -2.1,
+      "ema_spread": 1.19,
+      "adr": 6.8,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "YOU",
+      "rs": 90.6,
+      "score": 71.65,
+      "price": 55.13,
+      "chg": -5.34,
+      "dist10": -1.8,
+      "dist20": -0.5,
+      "ema_spread": 1.33,
+      "adr": 6.4,
+      "setup": "\ud83d\udcd0 Tight"
+    }
+  ],
+  "tier2": [
+    {
+      "ticker": "MRNA",
+      "rs": 99.9,
+      "score": 68.175,
+      "price": 255.01,
+      "chg": -1.87,
+      "dist10": 2.8,
+      "dist20": 4.8,
+      "ema_spread": 1.94,
+      "adr": 7.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "FSLY",
+      "rs": 89.8,
+      "score": 57.050000000000004,
+      "price": 20.94,
+      "chg": -3.37,
+      "dist10": 2.3,
+      "dist20": 5.4,
+      "ema_spread": 2.96,
+      "adr": 6.6,
+      "setup": "\ud83d\udcd0 Tight"
+    }
+  ],
+  "full_rankings": [
+    {
+      "ticker": "REPL",
+      "rs": 99.1,
+      "score": 79.775,
+      "price": 23.35,
+      "chg": 2.19,
+      "dist10": -0.6,
+      "dist20": -0.3,
+      "ema_spread": 0.37,
+      "adr": 5.5,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "SG",
+      "rs": 96.8,
+      "score": 84.8,
+      "price": 12.89,
+      "chg": -1.45,
+      "dist10": 1.0,
+      "dist20": 1.4,
+      "ema_spread": 0.45,
+      "adr": 5.5,
+      "setup": "\ud83c\udf00 Coil"
+    },
+    {
+      "ticker": "SMMT",
+      "rs": 91.3,
+      "score": 71.825,
+      "price": 21.43,
+      "chg": 0.85,
+      "dist10": -3.3,
+      "dist20": -2.1,
+      "ema_spread": 1.19,
+      "adr": 6.8,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "YOU",
+      "rs": 90.6,
+      "score": 71.65,
+      "price": 55.13,
+      "chg": -5.34,
+      "dist10": -1.8,
+      "dist20": -0.5,
+      "ema_spread": 1.33,
+      "adr": 6.4,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "ERAS",
+      "rs": 99.6,
+      "score": 73.9,
+      "price": 17.67,
+      "chg": -1.89,
+      "dist10": -4.4,
+      "dist20": -3.0,
+      "ema_spread": 1.48,
+      "adr": 6.3,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "ZETA",
+      "rs": 95.4,
+      "score": 77.64999999999999,
+      "price": 36.48,
+      "chg": 0.19,
+      "dist10": -0.3,
+      "dist20": 1.2,
+      "ema_spread": 1.56,
+      "adr": 5.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "U",
+      "rs": 92.7,
+      "score": 72.675,
+      "price": 52.75,
+      "chg": -0.85,
+      "dist10": 0.8,
+      "dist20": 2.5,
+      "ema_spread": 1.7,
+      "adr": 5.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "MRNA",
+      "rs": 99.9,
+      "score": 68.175,
+      "price": 255.01,
+      "chg": -1.87,
+      "dist10": 2.8,
+      "dist20": 4.8,
+      "ema_spread": 1.94,
+      "adr": 7.1,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "FSLY",
+      "rs": 89.8,
+      "score": 57.050000000000004,
+      "price": 20.94,
+      "chg": -3.37,
+      "dist10": 2.3,
+      "dist20": 5.4,
+      "ema_spread": 2.96,
+      "adr": 6.6,
+      "setup": "\ud83d\udcd0 Tight"
+    },
+    {
+      "ticker": "OKTA",
+      "rs": 98.5,
+      "score": 33.625,
+      "price": 248.97,
+      "chg": -2.0,
+      "dist10": 6.2,
+      "dist20": 11.0,
+      "ema_spread": 4.43,
+      "adr": 5.4,
+      "setup": "\ud83d\udccd Near"
+    }
+  ]
+}
